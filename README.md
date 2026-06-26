@@ -9,4 +9,4 @@ With a simple MLPClassifier with just two hidden layers with 64 and 32 neurons w
 
 
 
-![Diagram](./Figure_1.)
+![Diagram](./Figure_1.png)
